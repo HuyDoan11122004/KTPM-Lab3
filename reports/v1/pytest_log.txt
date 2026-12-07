@@ -1,0 +1,29 @@
+...............F.F................................F.F........F...F....FF [ 97%]
+.F                                                                       [100%]
+=================================== FAILURES ===================================
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_functions.py:60: assert 2 == 1
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_functions.py:60: assert 3 == 2
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_parking.py:89: assert True == False
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_parking.py:95: Failed: DID NOT RAISE <class 'ValueError'>
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_parking.py:195: assert 2 == 1
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_parking.py:240: assert 7000 == 5000
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_parking.py:288: AssertionError: assert {'blacklist':...ide': {}, ...} == {'blacklist':...ide': {}, ...}
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_parking.py:299: AssertionError: assert {'blacklist':...ide': {}, ...} == {'blacklist':...ide': {}, ...}
+/private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/test_parking.py:316: AssertionError: assert {'blacklist':...ide': {}, ...} == {'blacklist':...ide': {}, ...}
+- generated xml file: /private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/reports/v1/junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.9-final-0 _______________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file:///private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/reports/v1/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_functions.py::TestReq02ParkedHours::test_edge_around_whole_hours[exactly-1h]
+FAILED test_functions.py::TestReq02ParkedHours::test_edge_around_whole_hours[exactly-2h]
+FAILED test_parking.py::TestReq06EntryRules::test_edge_can_enter_requires_debt_strictly_below_limit[100000-False]
+FAILED test_parking.py::TestReq06EntryRules::test_edge_check_in_rejects_debt_at_limit_without_changing_state
+FAILED test_parking.py::TestReq09DuplicateCheckIn::test_edge_duplicate_keeps_occupied_and_state_with_one_space_left
+FAILED test_parking.py::TestReq10SuccessfulCheckOut::test_edge_exit_after_exactly_four_hours_stays_in_motorbike_package
+FAILED test_parking.py::TestReq12LostTicket::test_positive_lost_ticket_adds_surcharge_to_fee_and_prior_revenue
+FAILED test_parking.py::TestReq12LostTicket::test_positive_lost_ticket_surcharge_is_added_to_capped_car_fee
+FAILED test_parking.py::TestReq12LostTicket::test_edge_lost_ticket_at_zero_duration_charges_minimum_and_surcharge
+9 failed, 65 passed in 0.06s

@@ -1,0 +1,9 @@
+........................................................................ [ 97%]
+..                                                                       [100%]
+- generated xml file: /private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/reports/v2/junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.9-final-0 _______________
+
+Coverage JSON written to file reports/v2/coverage.json
+- Generated html report: file:///private/tmp/eduparking-lab3/notebook/eduparking-run-yqxpycnp/reports/v2/pytest_report.html -
+74 passed in 0.06s
